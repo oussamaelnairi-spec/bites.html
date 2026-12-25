@@ -1,0 +1,128 @@
+/* ---------- Universal selector ---------- */
+
+/* I use border-box so that padding and border are included in the
+   width of an element. This makes sizes easier to control and
+   stops boxes from becoming wider than expected. */
+* {
+    box-sizing: border-box;
+}
+
+/* ---------- Page and text (element selectors) ---------- */
+
+body {
+    margin: 0;
+    background-color: aliceblue;
+    color: #333333;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h2 {
+    margin-top: 0;
+    color: darkblue;
+    font-size: 28px;
+    text-align: center;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ---------- Header (class selectors) ---------- */
+
+.page-header {
+    padding: 20px;
+    text-align: center;
+}
+
+.hlll {
+    margin: 0;
+    color: darkblue;
+    font-size: 44px;
+}
+
+.tagline {
+    margin: 10px 0 0;
+}
+
+/* ---------- Navigation (descendant selectors) ---------- */
+
+.main-nav {
+    padding: 15px;
+    background-color: darkblue;
+}
+
+.main-nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.main-nav a {
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Menu section ---------- */
+
+.menu-section {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border: 2px solid darkblue;
+}
+
+/* ---------- Menu table ---------- */
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.menu-table th,
+.menu-table td {
+    padding: 12px;
+    border: 1px solid darkblue;
+    text-align: left;
+}
+
+.menu-table thead th {
+    background-color: darkblue;
+    color: white;
+}
+
+.menu-table .category {
+    background-color: aliceblue;
+    color: darkblue;
+    font-size: 20px;
+    text-align: center;
+}
+
+.dish-image {
+    display: block;
+    width: 120px;
+    height: 90px;
+    object-fit: cover;
+}
+
+.price {
+    font-weight: bold;
+}
+
+/* ---------- Footer (id selector) ---------- */
+
+#footer {
+    padding: 10px;
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+}

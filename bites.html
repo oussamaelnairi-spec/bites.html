@@ -1,20 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <link rel="stylesheet" href="design.css">
   <title>Delicious Bites Menu</title>
 </head>
 <body>
 
-  <header>
-    <h1>Delicious Bites</h1>
-    <p>Fresh food, made with love.</p>
+  <header class="page-header">
+    <h1 class="hlll">Delicious Bites</h1>
+    <p class="tagline">Fresh food, made with love.</p>
   </header>
 
+  <nav class="main-nav">
+    <ul>
+      <li><a href="#appetizers">Appetizers</a></li>
+      <li><a href="#main-courses">Main Courses</a></li>
+      <li><a href="#desserts">Desserts</a></li>
+    </ul>
+  </nav>
+
   <main>
-    <section>
+    <section class="menu-section">
       <h2>Our Menu</h2>
 
-      <table border="1">
+      <table class="menu-table">
         <thead>
           <tr>
             <th>Image</th>
@@ -27,82 +36,82 @@
         <!-- Appetizers -->
         <tbody>
           <tr>
-            <th colspan="4">Appetizers</th>
+            <th colspan="4" class="category" id="appetizers">Appetizers</th>
           </tr>
           <tr>
-            <td><img src="Bruschetta topped with tomato and basil.jpg" alt="Bruschetta topped with tomato and basil" width="90"height="150"></td>
+            <td><img class="dish-image" src="Bruschetta topped with tomato and basil.jpg" alt="Bruschetta topped with tomato and basil"></td>
             <td>Bruschetta</td>
             <td>Toasted bread with tomato, garlic and basil.</td>
-            <td>$6.00</td>
+            <td class="price">$6.00</td>
           </tr>
           <tr>
             <td>No image</td>
             <td>Tomato Soup</td>
             <td>Creamy tomato soup served with bread.</td>
-            <td>$5.00</td>
+            <td class="price">$5.00</td>
           </tr>
           <tr>
             <td>No image</td>
             <td>Caesar Salad</td>
             <td>Lettuce, croutons, parmesan and Caesar dressing.</td>
-            <td>$7.00</td>
+            <td class="price">$7.00</td>
           </tr>
         </tbody>
 
         <!-- Main Courses -->
         <tbody>
           <tr>
-            <th colspan="4">Main Courses</th>
+            <th colspan="4" class="category" id="main-courses">Main Courses</th>
           </tr>
           <tr>
-            <td><img src="traditional-margherita.jpg" alt="Margherita pizza with melted mozzarella" width="120"></td>
+            <td><img class="dish-image" src="traditional-margherita.jpg" alt="Margherita pizza with melted mozzarella"></td>
             <td>Margherita Pizza</td>
             <td>Tomato sauce, mozzarella and fresh basil.</td>
-            <td>$12.00</td>
+            <td class="price">$12.00</td>
           </tr>
           <tr>
             <td>No image</td>
             <td>Grilled Chicken</td>
             <td>Chicken breast with roasted vegetables.</td>
-            <td>$14.00</td>
+            <td class="price">$14.00</td>
           </tr>
           <tr>
             <td>No image</td>
             <td>Mushroom Pasta</td>
             <td>Pasta in a creamy mushroom sauce.</td>
-            <td>$13.00</td>
+            <td class="price">$13.00</td>
           </tr>
         </tbody>
 
         <!-- Desserts -->
         <tbody>
           <tr>
-            <th colspan="4">Desserts</th>
+            <th colspan="4" class="category" id="desserts">Desserts</th>
           </tr>
           <tr>
-            <td><img src="slice of chocolate cake.jpg" alt="Slice of chocolate cake" width="120"></td>
+            <td><img class="dish-image" src="slice of chocolate cake.jpg" alt="Slice of chocolate cake"></td>
             <td>Chocolate Cake</td>
             <td>Rich cake with chocolate icing.</td>
-            <td>$6.00</td>
+            <td class="price">$6.00</td>
           </tr>
           <tr>
             <td>No image</td>
             <td>Cheesecake</td>
             <td>Classic cheesecake with strawberry sauce.</td>
-            <td>$6.50</td>
+            <td class="price">$6.50</td>
           </tr>
           <tr>
             <td>No image</td>
             <td>Ice Cream</td>
             <td>Three scoops of vanilla, chocolate or strawberry.</td>
-            <td>$4.00</td>
+            <td class="price">$4.00</td>
           </tr>
         </tbody>
       </table>
     </section>
   </main>
 
-  <footer>
+  <footer id="footer">
     <p>&copy; 2026 Delicious Bites. All rights reserved.</p>
   </footer>
 
