@@ -126,3 +126,11 @@ p {
     color: white;
     text-align: center;
 }
+
+.photo-credits {
+    font-size: 13px;
+}
+
+.photo-credits a {
+    color: white;
+}
